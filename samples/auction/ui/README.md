@@ -37,7 +37,7 @@ Use the party switcher (top-right) to act as `Seller`, `Alice`, `Bob`, or
 ## Run against the hosted Tenzro node
 
 ```bash
-cp .env.tenzro.local .env.local      # then set:
+cp .env.example .env.local           # then set:
 #   LEDGER_BACKEND=tenzro
 #   TENZRO_RPC_ENDPOINT=https://rpc.tenzro.network
 #   TENZRO_API_KEY=<operator-issued canton-scope key>

@@ -2,3 +2,6 @@
 **/log/
 **/navigator.log
 **/.daml-tmp/
+
+# Local env files (may hold ledger JWTs / API keys)
+**/.env.*.local
